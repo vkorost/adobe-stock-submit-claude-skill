@@ -1,0 +1,27 @@
+{
+  "_comment_1": "Adobe's verdicts, as read from your own contributor portal. This is the",
+  "_comment_2": "ground truth that every analysis script reads. Keys are 'accepted_<tag>'",
+  "_comment_3": "or 'refused_<cause>'; values are lists of ORIGINAL filenames, matching",
+  "_comment_4": "qc.json exactly. Any key not starting with accepted_ or refused_ is",
+  "_comment_5": "ignored, which is why these comments are harmless.",
+  "_comment_6": "Causes, as Adobe labels them internally against what the page shows:",
+  "_comment_7": "  cause 4  'Property issues'       -> INTELLECTUAL PROPERTY REFUSAL",
+  "_comment_8": "  cause 8  'Similar auto rejected' -> SIMILAR CONTENT (automated)",
+  "_comment_9": "  cause 9  'Tech problems'        -> QUALITY ISSUES (a bucket, not a measurement)",
+  "_comment_10": "  cause 10 'None conformity - Visual' -> NON-COMPLIANT IMAGE",
+  "_comment_11": "See harness/portal_verdicts.js for how to read these out of the portal.",
+
+  "accepted_online": [
+    "EXAMPLE1.jpg",
+    "EXAMPLE2.jpg"
+  ],
+  "refused_tech": [
+    "EXAMPLE3.jpg"
+  ],
+  "refused_property": [
+    "EXAMPLE4.jpg"
+  ],
+  "refused_similar": [
+    "EXAMPLE5.jpg"
+  ]
+}

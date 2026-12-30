@@ -1,0 +1,54 @@
+# Measurement output. Regenerate it; never commit it.
+out/
+*.json
+
+# Images never belong in this repository. The whole point of out/ and the scratch
+# previews is that the pictures stay where the photographer keeps them.
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+*.png
+*.tif
+*.tiff
+*.cr2
+*.cr3
+*.arw
+*.dng
+
+# exiftool leaves these behind until --clean-backups
+*_original
+*_exiftool_tmp
+*.args
+
+# Per-batch items modules hold real titles, keywords and place names for real photographs.
+# They are YOUR data, not part of the tool. Commit them somewhere private if at all.
+harness/*_items.py
+!examples/items_module_template.py
+
+# Your own verdict record, for the same reason, plus it names moderators by implication.
+outcomes.py
+verdicts*.json
+sites*.json
+
+# The templates in examples/ are the tool, not your data. Negations must come AFTER the
+# patterns they override, or git keeps the exclusion - which it did, silently, on the
+# first attempt at this file.
+!examples/*.json
+
+# The optional face-detection model. Download it; do not vendor it.
+models/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

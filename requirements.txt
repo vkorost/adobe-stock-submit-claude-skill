@@ -1,0 +1,19 @@
+# Python packages for the adobe-stock-submit harness.
+#   pip install -r requirements.txt
+#
+# Python 3.11 or newer. Developed on 3.13.
+
+numpy>=1.26
+scipy>=1.11
+Pillow>=10.0
+
+# PINNED DELIBERATELY, AND THE PIN IS NOT COSMETIC.
+# OpenCV 5 ships no Haar cascade XML. An unpinned install silently turns an older face
+# detector into a function that reports success on every file - which is exactly what
+# happened, and it looked like good news for weeks. See
+# skills/adobe-stock-batch/references/skipped-steps.md.
+opencv-python-headless==4.10.0.84
+
+# Only randomness.py needs this, for the leave-one-out models. Everything that gates a
+# batch works without it.
+scikit-learn>=1.3

@@ -1,0 +1,6 @@
+{
+  "_comment": "filename -> the place it was shot. Supply this to randomness.py: the within-site null is the whole point of that instrument, and without it the result is only an upper bound. One label per distinct location, spelled consistently.",
+  "EXAMPLE1.jpg": "Site A",
+  "EXAMPLE2.jpg": "Site A",
+  "EXAMPLE3.jpg": "Site B"
+}
